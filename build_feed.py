@@ -9,20 +9,37 @@ import os
 import re
 
 BASE_URL = "https://wotblitz.com"
-NEWS_URL = "https://wotblitz.com/en/news"
+NEWS_URL = BASE_URL + "/en/news"
 OUTPUT = "docs/feed.xml"
 
-HEADERS = {
-    "User-Agent": "Mozilla/5.0"
-}
+HEADERS = {"User-Agent": "Mozilla/5.0"}
 
 response = requests.get(NEWS_URL, headers=HEADERS, timeout=30)
 response.raise_for_status()
-
 soup = BeautifulSoup(response.text, "html.parser")
 
 articles = []
 seen = set()
+
+def get_image(img, page_url):
+    if not img:
+        return ""
+
+    image = (
+        img.get("data-src")
+        or img.get("data-lazy-src")
+        or img.get("src")
+        or ""
+    )
+
+    if not image and img.get("srcset"):
+        image = img["srcset"].split(",")[-1].strip().split(" ")[0]
+
+    if image.startswith("data:"):
+        image = ""
+
+    return urljoin(page_url, image) if image else ""
+
 
 for link in soup.find_all("a", href=True):
 
@@ -34,113 +51,80 @@ for link in soup.find_all("a", href=True):
     if url in seen:
         continue
 
-    title = link.get_text(" ", strip=True)
+    seen.add(url)
+
+    # Find the news card containing this link
+    card = link
+
+    for parent in link.parents:
+        if parent.find("img") and parent.find(["h2", "h3", "p"]):
+            card = parent
+            break
+
+    # Get the article page
+    try:
+        page = requests.get(url, headers=HEADERS, timeout=20)
+        page.raise_for_status()
+        detail = BeautifulSoup(page.text, "html.parser")
+    except requests.RequestException as error:
+        print("Could not fetch:", url, error)
+        continue
+
+    # Exact article title
+    heading = detail.find("h1")
+    title = heading.get_text(" ", strip=True) if heading else ""
 
     if not title:
         continue
 
-    seen.add(url)
+    # Short description from the news card
+    description = ""
 
-    card = link
+    for p in card.find_all("p"):
+        candidate = p.get_text(" ", strip=True)
 
-    for parent in link.parents:
-        if parent.name in ["article", "li"]:
-            card = parent
+        if candidate and candidate.lower() != title.lower():
+            description = candidate
             break
 
-        if parent.name == "div" and parent.find("img"):
-            card = parent
-            break
+    # Fallback to article description metadata
+    if not description:
+        meta = detail.find("meta", property="og:description")
+        if meta:
+            description = meta.get("content", "")
 
+    # Prefer the image belonging to this article
     image = ""
 
-    img = card.find("img")
+    for img in detail.find_all("img"):
+        alt = img.get("alt", "").strip()
 
-    if img:
-        image = (
-            img.get("src")
-            or img.get("data-src")
-            or img.get("data-lazy-src")
-            or ""
-        )
+        if title.lower() in alt.lower():
+            image = get_image(img, url)
+            if image:
+                break
 
-        if not image and img.get("srcset"):
-            image = img["srcset"].split(",")[-1].strip().split(" ")[0]
+    # Fallback: use an image from the news card
+    if not image:
+        image = get_image(card.find("img"), NEWS_URL)
 
-        if image:
-            image = urljoin(url, image)
-
-    description = card.get_text(" ", strip=True)
-
-    if title in description:
-        description = description.replace(title, "", 1).strip()
+    # Last fallback: article's Open Graph image
+    if not image:
+        meta = detail.find("meta", property="og:image")
+        if meta:
+            image = urljoin(url, meta.get("content", ""))
 
     articles.append({
         "title": title,
         "link": url,
         "description": description,
-        "image": image,
-        "date": None
+        "image": image
     })
 
-
-# Get missing images and descriptions from article pages
-
-for article in articles[:30]:
-
-    try:
-        page = requests.get(
-            article["link"],
-            headers=HEADERS,
-            timeout=20
-        )
-
-        page.raise_for_status()
-        detail = BeautifulSoup(page.text, "html.parser")
-
-        def meta_value(*names):
-            for name in names:
-                tag = detail.find(
-                    "meta",
-                    attrs={"property": name}
-                ) or detail.find(
-                    "meta",
-                    attrs={"name": name}
-                )
-
-                if tag and tag.get("content"):
-                    return tag["content"]
-
-            return ""
-
-        if not article["image"]:
-            article["image"] = meta_value("og:image")
-
-        if not article["description"]:
-            article["description"] = meta_value(
-                "og:description",
-                "description"
-            )
-
-        date = meta_value(
-            "article:published_time",
-            "datePublished"
-        )
-
-        if date:
-            try:
-                article["date"] = datetime.fromisoformat(
-                    date.replace("Z", "+00:00")
-                )
-            except ValueError:
-                pass
-
-    except requests.RequestException as error:
-        print("Could not fetch:", article["link"], error)
+    print("Found:", title, "| Image:", bool(image))
 
 
 # Create RSS feed
-
 rss = ET.Element("rss", {
     "version": "2.0",
     "xmlns:media": "http://search.yahoo.com/mrss/"
@@ -152,9 +136,9 @@ ET.SubElement(channel, "title").text = "World of Tanks Blitz"
 ET.SubElement(channel, "description").text = "Official WoT Blitz News"
 ET.SubElement(channel, "link").text = NEWS_URL
 ET.SubElement(channel, "language").text = "en"
-
-now = datetime.now(timezone.utc)
-ET.SubElement(channel, "lastBuildDate").text = format_datetime(now)
+ET.SubElement(channel, "lastBuildDate").text = format_datetime(
+    datetime.now(timezone.utc)
+)
 
 for article in articles[:30]:
 
@@ -166,42 +150,32 @@ for article in articles[:30]:
         "isPermaLink": "true"
     }).text = article["link"]
 
-    date = article["date"] or now
-    if date.tzinfo is None:
-        date = date.replace(tzinfo=timezone.utc)
-
-    ET.SubElement(item, "pubDate").text = format_datetime(date)
+    ET.SubElement(item, "pubDate").text = format_datetime(
+        datetime.now(timezone.utc)
+    )
 
     description = article["description"]
 
     if article["image"]:
-        image_html = (
-            '<img src="' + article["image"] +
-            '" style="width:100%;" />'
+        description = (
+            '<img src="' + article["image"] + '" />'
+            + "<p>" + description + "</p>"
         )
-        description = image_html + "<p>" + description + "</p>"
 
         ET.SubElement(
             item,
             "{http://search.yahoo.com/mrss/}content",
-            {
-                "url": article["image"],
-                "medium": "image"
-            }
+            {"url": article["image"], "medium": "image"}
         )
 
     ET.SubElement(item, "description").text = description
+
 
 os.makedirs("docs", exist_ok=True)
 
 tree = ET.ElementTree(rss)
 ET.indent(tree, space="  ")
-
-tree.write(
-    OUTPUT,
-    encoding="utf-8",
-    xml_declaration=True
-)
+tree.write(OUTPUT, encoding="utf-8", xml_declaration=True)
 
 print("RSS feed generated:", OUTPUT)
 print("Articles found:", len(articles))
