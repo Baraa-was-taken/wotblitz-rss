@@ -5,9 +5,18 @@
 <description><![CDATA[ World of Tanks Blitz news ]]></description>
 <link>https://wotblitz.com/en/news</link>
 <image><url>https://wotblitz.com/images/logo-blitzshield_dark.svg</url><title>World of Tanks Blitz</title><link>https://wotblitz.com/en/news</link></image>
-<lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 09:25:00 +0000</lastBuildDate>
 <atom:link href="https://Baraa-was-taken.github.io/wotblitz-rss/feed.xml" rel="self" type="application/rss+xml"/>
 <language><![CDATA[ en ]]></language>
+<item>
+<title><![CDATA[ Jingle Shells Stream! ]]></title>
+<description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/ajAweQmi@2x.webp" style="width: 100%;" /><div>THE ONE AND ONLY!</div></div> ]]></description>
+<link>https://wotblitz.com/en/news/jingle-shell-stream-2026</link>
+<guid isPermaLink="false">74dcc41323c0220414fabe491e01bb8b</guid>
+<dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
+<pubDate>Thu, 17 Dec 2026 09:25:00 +0000</pubDate>
+<media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/ajAweQmi@2x.webp"/>
+</item>
 <item>
 <title><![CDATA[ Crash Testing Minigame ]]></title>
 <description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/VwpcUV8t@2x.webp" style="width: 100%;" /><div>Take part in the tests and claim prizes!</div></div> ]]></description>
@@ -88,15 +97,6 @@
 <dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
 <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
 <media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/CGnL0OqH@2x.webp"/>
-</item>
-<item>
-<title><![CDATA[ Gear up with XBOX Game Pass bonuses! ]]></title>
-<description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/LKGSLlJT@2x.webp" style="width: 100%;" /><div>Get an exclusive avatar and stock up on resources!</div></div> ]]></description>
-<link>https://wotblitz.com/en/news/xbox-game-pass</link>
-<guid isPermaLink="false">598ec9a92413ca840f95e3225a074a28</guid>
-<dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
-<pubDate>Tue, 01 Dec 2026 16:15:00 +0000</pubDate>
-<media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/LKGSLlJT@2x.webp"/>
 </item>
 </channel>
 </rss>
