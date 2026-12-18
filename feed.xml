@@ -5,9 +5,18 @@
 <description><![CDATA[ World of Tanks Blitz news ]]></description>
 <link>https://wotblitz.com/en/news</link>
 <image><url>https://wotblitz.com/images/logo-blitzshield_dark.svg</url><title>World of Tanks Blitz</title><link>https://wotblitz.com/en/news</link></image>
-<lastBuildDate>Thu, 17 Dec 2026 09:25:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 07:00:00 +0000</lastBuildDate>
 <atom:link href="https://Baraa-was-taken.github.io/wotblitz-rss/feed.xml" rel="self" type="application/rss+xml"/>
 <language><![CDATA[ en ]]></language>
+<item>
+<title><![CDATA[ Open Reinforcement Containers! ]]></title>
+<description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/YYG6b8yv@2x.webp" style="width: 100%;" /><div>This is your chance to get exactly the tank you don't have yet!</div></div> ]]></description>
+<link>https://wotblitz.com/en/news/reinforcement-containers</link>
+<guid isPermaLink="false">d419332e16b65d7465ae4add80d9ee89</guid>
+<dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
+<pubDate>Fri, 18 Dec 2026 07:00:00 +0000</pubDate>
+<media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/YYG6b8yv@2x.webp"/>
+</item>
 <item>
 <title><![CDATA[ Jingle Shells Stream! ]]></title>
 <description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/ajAweQmi@2x.webp" style="width: 100%;" /><div>THE ONE AND ONLY!</div></div> ]]></description>
@@ -88,15 +97,6 @@
 <dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
 <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
 <media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/dcFmQ22u@2x.webp"/>
-</item>
-<item>
-<title><![CDATA[ All About December in Blitz! ]]></title>
-<description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/CGnL0OqH@2x.webp" style="width: 100%;" /><div>What events? When? What's inside?</div></div> ]]></description>
-<link>https://wotblitz.com/en/news/december-2026</link>
-<guid isPermaLink="false">e4a136ee7b8aaa28c572e68be5e6039d</guid>
-<dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
-<pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
-<media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/CGnL0OqH@2x.webp"/>
 </item>
 </channel>
 </rss>

@@ -5,12 +5,6 @@
   "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/v9iFTZ1e@2x.webp",
   "date": "2026-12-04T09:00:00+00:00"
  },
- "https://wotblitz.com/en/news/december-2026": {
-  "title": "All About December in Blitz!",
-  "desc": "What events? When? What's inside?",
-  "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/CGnL0OqH@2x.webp",
-  "date": "2026-12-03T14:00:00+00:00"
- },
  "https://wotblitz.com/en/news/jingle-mail-2026": {
   "title": "Jingle Mail Event",
   "desc": "Open Mailboxes!",
@@ -58,5 +52,11 @@
   "desc": "THE ONE AND ONLY!",
   "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/ajAweQmi@2x.webp",
   "date": "2026-12-17T09:25:00+00:00"
+ },
+ "https://wotblitz.com/en/news/reinforcement-containers": {
+  "title": "Open Reinforcement Containers!",
+  "desc": "This is your chance to get exactly the tank you don't have yet!",
+  "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/YYG6b8yv@2x.webp",
+  "date": "2026-12-18T07:00:00+00:00"
  }
 }
