@@ -1,10 +1,4 @@
 {
- "https://wotblitz.com/en/news/holiday-ops-2027-event": {
-  "title": "Holiday Ops 2027!",
-  "desc": "Pick Steve Buscemi’s contracts and choose your holiday rewards!",
-  "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/v9iFTZ1e@2x.webp",
-  "date": "2026-12-04T09:00:00+00:00"
- },
  "https://wotblitz.com/en/news/jingle-mail-2026": {
   "title": "Jingle Mail Event",
   "desc": "Open Mailboxes!",
@@ -41,12 +35,6 @@
   "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/hPzNlyeJ@2x.webp",
   "date": "2026-12-09T12:15:59+00:00"
  },
- "https://wotblitz.com/en/news/festive-town-2026": {
-  "title": "Festive Town Event",
-  "desc": "Get new tanks in your collection!",
-  "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/dcFmQ22u@2x.webp",
-  "date": "2026-12-04T06:00:00+00:00"
- },
  "https://wotblitz.com/en/news/jingle-shell-stream-2026": {
   "title": "Jingle Shells Stream!",
   "desc": "THE ONE AND ONLY!",
@@ -58,5 +46,17 @@
   "desc": "This is your chance to get exactly the tank you don't have yet!",
   "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/YYG6b8yv@2x.webp",
   "date": "2026-12-18T07:00:00+00:00"
+ },
+ "https://wotblitz.com/en/news/holiday-ops-2027-gift": {
+  "title": "Claim Your Gift from Steve Buscemi!",
+  "desc": "The new Tier IX TBT awaits!",
+  "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/ciWS4bjg@2x.webp",
+  "date": "2026-12-18T13:10:00+00:00"
+ },
+ "https://wotblitz.com/en/news/auction-2026-december": {
+  "title": "Everyone to the Auction!",
+  "desc": "Lots include a numbered camouflage for the Kranvagn!",
+  "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/vAL4YRWe@2x.webp",
+  "date": "2026-12-18T13:00:00+00:00"
  }
 }

@@ -5,9 +5,27 @@
 <description><![CDATA[ World of Tanks Blitz news ]]></description>
 <link>https://wotblitz.com/en/news</link>
 <image><url>https://wotblitz.com/images/logo-blitzshield_dark.svg</url><title>World of Tanks Blitz</title><link>https://wotblitz.com/en/news</link></image>
-<lastBuildDate>Fri, 18 Dec 2026 07:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 13:10:00 +0000</lastBuildDate>
 <atom:link href="https://Baraa-was-taken.github.io/wotblitz-rss/feed.xml" rel="self" type="application/rss+xml"/>
 <language><![CDATA[ en ]]></language>
+<item>
+<title><![CDATA[ Claim Your Gift from Steve Buscemi! ]]></title>
+<description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/ciWS4bjg@2x.webp" style="width: 100%;" /><div>The new Tier IX TBT awaits!</div></div> ]]></description>
+<link>https://wotblitz.com/en/news/holiday-ops-2027-gift</link>
+<guid isPermaLink="false">9a393e0c2fd281af1128bf9590f52a4f</guid>
+<dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
+<pubDate>Fri, 18 Dec 2026 13:10:00 +0000</pubDate>
+<media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/ciWS4bjg@2x.webp"/>
+</item>
+<item>
+<title><![CDATA[ Everyone to the Auction! ]]></title>
+<description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/vAL4YRWe@2x.webp" style="width: 100%;" /><div>Lots include a numbered camouflage for the Kranvagn!</div></div> ]]></description>
+<link>https://wotblitz.com/en/news/auction-2026-december</link>
+<guid isPermaLink="false">7f792813fd29c906dc942ffa45c79cfe</guid>
+<dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
+<pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+<media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/vAL4YRWe@2x.webp"/>
+</item>
 <item>
 <title><![CDATA[ Open Reinforcement Containers! ]]></title>
 <description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/YYG6b8yv@2x.webp" style="width: 100%;" /><div>This is your chance to get exactly the tank you don't have yet!</div></div> ]]></description>
@@ -79,24 +97,6 @@
 <dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
 <pubDate>Wed, 09 Dec 2026 12:15:59 +0000</pubDate>
 <media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/hPzNlyeJ@2x.webp"/>
-</item>
-<item>
-<title><![CDATA[ Holiday Ops 2027! ]]></title>
-<description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/v9iFTZ1e@2x.webp" style="width: 100%;" /><div>Pick Steve Buscemi’s contracts and choose your holiday rewards!</div></div> ]]></description>
-<link>https://wotblitz.com/en/news/holiday-ops-2027-event</link>
-<guid isPermaLink="false">e1da2b9394c29638803cdb6eb90d9545</guid>
-<dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
-<pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-<media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/v9iFTZ1e@2x.webp"/>
-</item>
-<item>
-<title><![CDATA[ Festive Town Event ]]></title>
-<description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/dcFmQ22u@2x.webp" style="width: 100%;" /><div>Get new tanks in your collection!</div></div> ]]></description>
-<link>https://wotblitz.com/en/news/festive-town-2026</link>
-<guid isPermaLink="false">7e0a3874f74a18edbb6229142f7061ff</guid>
-<dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
-<pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-<media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/dcFmQ22u@2x.webp"/>
 </item>
 </channel>
 </rss>
