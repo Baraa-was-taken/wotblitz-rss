@@ -29,12 +29,6 @@
   "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/w1BdeOYH@2x.webp",
   "date": "2026-12-09T14:15:00+00:00"
  },
- "https://wotblitz.com/en/news/play-fair-3": {
-  "title": "Play Fair! #3",
-  "desc": "And we advise everyone to do the same.",
-  "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/hPzNlyeJ@2x.webp",
-  "date": "2026-12-09T12:15:59+00:00"
- },
  "https://wotblitz.com/en/news/jingle-shell-stream-2026": {
   "title": "Jingle Shells Stream!",
   "desc": "THE ONE AND ONLY!",
@@ -58,5 +52,11 @@
   "desc": "Lots include a numbered camouflage for the Kranvagn!",
   "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/vAL4YRWe@2x.webp",
   "date": "2026-12-18T13:00:00+00:00"
+ },
+ "https://wotblitz.com/en/news/jingle-mail-2026-results": {
+  "title": "Jingle Mail Event Results",
+  "desc": "See what awaits you!",
+  "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/iYrScuwu@2x.webp",
+  "date": "2026-12-18T20:40:00+00:00"
  }
 }

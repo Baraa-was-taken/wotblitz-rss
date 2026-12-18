@@ -5,9 +5,18 @@
 <description><![CDATA[ World of Tanks Blitz news ]]></description>
 <link>https://wotblitz.com/en/news</link>
 <image><url>https://wotblitz.com/images/logo-blitzshield_dark.svg</url><title>World of Tanks Blitz</title><link>https://wotblitz.com/en/news</link></image>
-<lastBuildDate>Fri, 18 Dec 2026 13:10:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 20:40:00 +0000</lastBuildDate>
 <atom:link href="https://Baraa-was-taken.github.io/wotblitz-rss/feed.xml" rel="self" type="application/rss+xml"/>
 <language><![CDATA[ en ]]></language>
+<item>
+<title><![CDATA[ Jingle Mail Event Results ]]></title>
+<description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/iYrScuwu@2x.webp" style="width: 100%;" /><div>See what awaits you!</div></div> ]]></description>
+<link>https://wotblitz.com/en/news/jingle-mail-2026-results</link>
+<guid isPermaLink="false">a6e1d9db500ad27e9d53e0fdbc746a16</guid>
+<dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
+<pubDate>Fri, 18 Dec 2026 20:40:00 +0000</pubDate>
+<media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/iYrScuwu@2x.webp"/>
+</item>
 <item>
 <title><![CDATA[ Claim Your Gift from Steve Buscemi! ]]></title>
 <description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/ciWS4bjg@2x.webp" style="width: 100%;" /><div>The new Tier IX TBT awaits!</div></div> ]]></description>
@@ -88,15 +97,6 @@
 <dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
 <pubDate>Wed, 09 Dec 2026 14:15:00 +0000</pubDate>
 <media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/w1BdeOYH@2x.webp"/>
-</item>
-<item>
-<title><![CDATA[ Play Fair! #3 ]]></title>
-<description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/hPzNlyeJ@2x.webp" style="width: 100%;" /><div>And we advise everyone to do the same.</div></div> ]]></description>
-<link>https://wotblitz.com/en/news/play-fair-3</link>
-<guid isPermaLink="false">2407ee093d6f50ef6561136072702051</guid>
-<dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
-<pubDate>Wed, 09 Dec 2026 12:15:59 +0000</pubDate>
-<media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/hPzNlyeJ@2x.webp"/>
 </item>
 </channel>
 </rss>
