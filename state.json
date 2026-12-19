@@ -23,12 +23,6 @@
   "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/1Xz4IOdf@2x.webp",
   "date": "2026-12-12T12:00:00+00:00"
  },
- "https://wotblitz.com/en/news/tier-xi-stream": {
-  "title": "Stream: See the Tier XI in Action",
-  "desc": "Watch live gameplay with the new tanks!",
-  "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/w1BdeOYH@2x.webp",
-  "date": "2026-12-09T14:15:00+00:00"
- },
  "https://wotblitz.com/en/news/jingle-shell-stream-2026": {
   "title": "Jingle Shells Stream!",
   "desc": "THE ONE AND ONLY!",
@@ -58,5 +52,11 @@
   "desc": "See what awaits you!",
   "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/iYrScuwu@2x.webp",
   "date": "2026-12-18T20:40:00+00:00"
+ },
+ "https://wotblitz.com/en/news/tank-campaigns-2026": {
+  "title": "Tank Campaigns: The Path to Black Rock",
+  "desc": "Find out how to get a Tier XI Collector tank!",
+  "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/hnJeMPAo@2x.webp",
+  "date": "2026-12-19T13:20:00+00:00"
  }
 }

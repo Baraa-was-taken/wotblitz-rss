@@ -5,9 +5,18 @@
 <description><![CDATA[ World of Tanks Blitz news ]]></description>
 <link>https://wotblitz.com/en/news</link>
 <image><url>https://wotblitz.com/images/logo-blitzshield_dark.svg</url><title>World of Tanks Blitz</title><link>https://wotblitz.com/en/news</link></image>
-<lastBuildDate>Fri, 18 Dec 2026 20:40:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 13:20:00 +0000</lastBuildDate>
 <atom:link href="https://Baraa-was-taken.github.io/wotblitz-rss/feed.xml" rel="self" type="application/rss+xml"/>
 <language><![CDATA[ en ]]></language>
+<item>
+<title><![CDATA[ Tank Campaigns: The Path to Black Rock ]]></title>
+<description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/hnJeMPAo@2x.webp" style="width: 100%;" /><div>Find out how to get a Tier XI Collector tank!</div></div> ]]></description>
+<link>https://wotblitz.com/en/news/tank-campaigns-2026</link>
+<guid isPermaLink="false">aa66af02b52465a59c4a19ad2ee46a21</guid>
+<dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
+<pubDate>Sat, 19 Dec 2026 13:20:00 +0000</pubDate>
+<media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/hnJeMPAo@2x.webp"/>
+</item>
 <item>
 <title><![CDATA[ Jingle Mail Event Results ]]></title>
 <description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/iYrScuwu@2x.webp" style="width: 100%;" /><div>See what awaits you!</div></div> ]]></description>
@@ -88,15 +97,6 @@
 <dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
 <pubDate>Thu, 10 Dec 2026 20:00:00 +0000</pubDate>
 <media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/fetIT7R7@2x.webp"/>
-</item>
-<item>
-<title><![CDATA[ Stream: See the Tier XI in Action ]]></title>
-<description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/w1BdeOYH@2x.webp" style="width: 100%;" /><div>Watch live gameplay with the new tanks!</div></div> ]]></description>
-<link>https://wotblitz.com/en/news/tier-xi-stream</link>
-<guid isPermaLink="false">fc562d953c86aa11d28c39254d580a94</guid>
-<dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
-<pubDate>Wed, 09 Dec 2026 14:15:00 +0000</pubDate>
-<media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/w1BdeOYH@2x.webp"/>
 </item>
 </channel>
 </rss>
