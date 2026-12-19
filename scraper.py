@@ -93,6 +93,7 @@ def main():
             locale="en-US",
         ).new_page()
         listing = get_listing(page)[:MAX_ITEMS]
+        print("FOUND:", [e["link"] for e in listing])
         for entry in listing:
             link = entry["link"]
             if link in state and state[link].get("title"):
