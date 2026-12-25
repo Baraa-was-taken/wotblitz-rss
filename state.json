@@ -1,21 +1,9 @@
 {
- "https://wotblitz.com/en/news/crash-testing-minigame": {
-  "title": "Crash Testing Minigame",
-  "desc": "Take part in the tests and claim prizes!",
-  "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/VwpcUV8t@2x.webp",
-  "date": "2026-12-14T12:00:00+00:00"
- },
  "https://wotblitz.com/en/news/update-2-0-release-date": {
   "title": "When Is Update 2.0 Coming?",
   "desc": "Six days into 2027.",
   "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/fetIT7R7@2x.webp",
   "date": "2026-12-10T20:00:00+00:00"
- },
- "https://wotblitz.com/en/news/tier-xi-mechanics": {
-  "title": "Tier XI Mechanics",
-  "desc": "Update 2.0 brings Tier XI tanks, each with a unique mechanic!",
-  "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/1Xz4IOdf@2x.webp",
-  "date": "2026-12-12T12:00:00+00:00"
  },
  "https://wotblitz.com/en/news/jingle-shell-stream-2026": {
   "title": "Jingle Shells Stream!",
@@ -64,5 +52,17 @@
   "desc": "Full battle readiness mode!",
   "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/978TRbht@2x.webp",
   "date": "2026-12-25T06:00:00+00:00"
+ },
+ "https://wotblitz.com/en/news/backroom-stock-december-2026": {
+  "title": "Backroom Stock: Winter Dispatch Event",
+  "desc": "Looking for new vehicles? You're in the right place!",
+  "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/CZOUFi7F@2x.webp",
+  "date": "2026-12-25T13:00:00+00:00"
+ },
+ "https://wotblitz.com/en/news/winter-holiday-sale-2026": {
+  "title": "Holiday Sale",
+  "desc": "Bonuses, Multiple x5, and Discounts of up to 70%!",
+  "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/hXOnNk1I@2x.webp",
+  "date": "2026-12-25T12:00:00+00:00"
  }
 }

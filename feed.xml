@@ -5,9 +5,27 @@
 <description><![CDATA[ World of Tanks Blitz news ]]></description>
 <link>https://wotblitz.com/en/news</link>
 <image><url>https://wotblitz.com/images/logo-blitzshield_dark.svg</url><title>World of Tanks Blitz</title><link>https://wotblitz.com/en/news</link></image>
-<lastBuildDate>Fri, 25 Dec 2026 06:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://Baraa-was-taken.github.io/wotblitz-rss/feed.xml" rel="self" type="application/rss+xml"/>
 <language><![CDATA[ en ]]></language>
+<item>
+<title><![CDATA[ Backroom Stock: Winter Dispatch Event ]]></title>
+<description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/CZOUFi7F@2x.webp" style="width: 100%;" /><div>Looking for new vehicles? You're in the right place!</div></div> ]]></description>
+<link>https://wotblitz.com/en/news/backroom-stock-december-2026</link>
+<guid isPermaLink="false">b175123c5a3180d033013c448ebd0728</guid>
+<dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
+<pubDate>Fri, 25 Dec 2026 13:00:00 +0000</pubDate>
+<media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/CZOUFi7F@2x.webp"/>
+</item>
+<item>
+<title><![CDATA[ Holiday Sale ]]></title>
+<description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/hXOnNk1I@2x.webp" style="width: 100%;" /><div>Bonuses, Multiple x5, and Discounts of up to 70%!</div></div> ]]></description>
+<link>https://wotblitz.com/en/news/winter-holiday-sale-2026</link>
+<guid isPermaLink="false">dc1fb86843996d67b7549ef95e2417bd</guid>
+<dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+<media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/hXOnNk1I@2x.webp"/>
+</item>
 <item>
 <title><![CDATA[ Perimeter Alert Event ]]></title>
 <description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/978TRbht@2x.webp" style="width: 100%;" /><div>Full battle readiness mode!</div></div> ]]></description>
@@ -79,24 +97,6 @@
 <dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
 <pubDate>Thu, 17 Dec 2026 09:25:00 +0000</pubDate>
 <media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/ajAweQmi@2x.webp"/>
-</item>
-<item>
-<title><![CDATA[ Crash Testing Minigame ]]></title>
-<description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/VwpcUV8t@2x.webp" style="width: 100%;" /><div>Take part in the tests and claim prizes!</div></div> ]]></description>
-<link>https://wotblitz.com/en/news/crash-testing-minigame</link>
-<guid isPermaLink="false">a6d2b6e96e01cc01ec8d6ed6cf2e0836</guid>
-<dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-<media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/VwpcUV8t@2x.webp"/>
-</item>
-<item>
-<title><![CDATA[ Tier XI Mechanics ]]></title>
-<description><![CDATA[ <div><img src="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/1Xz4IOdf@2x.webp" style="width: 100%;" /><div>Update 2.0 brings Tier XI tanks, each with a unique mechanic!</div></div> ]]></description>
-<link>https://wotblitz.com/en/news/tier-xi-mechanics</link>
-<guid isPermaLink="false">b1041281c04151a30ba21e7b5d496421</guid>
-<dc:creator><![CDATA[ World of Tanks Blitz ]]></dc:creator>
-<pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
-<media:content medium="image" url="https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/1Xz4IOdf@2x.webp"/>
 </item>
 <item>
 <title><![CDATA[ When Is Update 2.0 Coming? ]]></title>
