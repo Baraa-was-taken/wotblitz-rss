@@ -1,10 +1,4 @@
 {
- "https://wotblitz.com/en/news/jingle-mail-2026": {
-  "title": "Jingle Mail Event",
-  "desc": "Open Mailboxes!",
-  "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/iYrScuwu@2x.webp",
-  "date": "2026-12-11T07:00:00+00:00"
- },
  "https://wotblitz.com/en/news/crash-testing-minigame": {
   "title": "Crash Testing Minigame",
   "desc": "Take part in the tests and claim prizes!",
@@ -64,5 +58,11 @@
   "desc": "Take a sneak peek into the future!",
   "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/rsI4UcPe@2x.webp",
   "date": "2026-12-22T13:40:00+00:00"
+ },
+ "https://wotblitz.com/en/news/perimeter-alert-event": {
+  "title": "Perimeter Alert Event",
+  "desc": "Full battle readiness mode!",
+  "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/978TRbht@2x.webp",
+  "date": "2026-12-25T06:00:00+00:00"
  }
 }
