@@ -1,10 +1,4 @@
 {
- "https://wotblitz.com/en/news/reinforcement-containers": {
-  "title": "Open Reinforcement Containers!",
-  "desc": "This is your chance to get exactly the tank you don't have yet!",
-  "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/YYG6b8yv@2x.webp",
-  "date": "2026-12-18T07:00:00+00:00"
- },
  "https://wotblitz.com/en/news/holiday-ops-2027-gift": {
   "title": "Claim Your Gift from Steve Buscemi!",
   "desc": "The new Tier IX TBT awaits!",
@@ -58,5 +52,11 @@
   "desc": "Details About the New Map.",
   "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/qQ9pijIf@2x.webp",
   "date": "2026-12-29T10:00:00+00:00"
+ },
+ "https://wotblitz.com/en/news/tier-xi-faq": {
+  "title": "All About Tier XI Tanks",
+  "desc": "We answer the most popular questions!",
+  "img": "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/f3jVeWKF@2x.webp",
+  "date": "2026-12-30T15:15:00+00:00"
  }
 }
